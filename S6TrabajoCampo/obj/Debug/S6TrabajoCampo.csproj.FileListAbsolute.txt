@@ -1,0 +1,7 @@
+D:\PACHECO\S6TrabajoCampo\S6TrabajoCampo\obj\Debug\S6TrabajoCampo.csproj.AssemblyReference.cache
+D:\PACHECO\S6TrabajoCampo\S6TrabajoCampo\obj\Debug\S6TrabajoCampo.csproj.CoreCompileInputs.cache
+D:\PACHECO\S6TrabajoCampo\S6TrabajoCampo\bin\Debug\S6TrabajoCampo.exe.config
+D:\PACHECO\S6TrabajoCampo\S6TrabajoCampo\bin\Debug\S6TrabajoCampo.exe
+D:\PACHECO\S6TrabajoCampo\S6TrabajoCampo\bin\Debug\S6TrabajoCampo.pdb
+D:\PACHECO\S6TrabajoCampo\S6TrabajoCampo\obj\Debug\S6TrabajoCampo.exe
+D:\PACHECO\S6TrabajoCampo\S6TrabajoCampo\obj\Debug\S6TrabajoCampo.pdb
